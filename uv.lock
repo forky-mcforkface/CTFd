@@ -386,7 +386,7 @@ requires-dist = [
     { name = "pydantic", specifier = "==1.6.2" },
     { name = "pymysql", extras = ["rsa"], specifier = "==1.1.1" },
     { name = "pynacl", specifier = "==1.6.2" },
-    { name = "python-dotenv", specifier = "==0.13.0" },
+    { name = "python-dotenv", specifier = "==1.2.2" },
     { name = "python-geoacumen-city", specifier = "==2023.4.15" },
     { name = "redis", specifier = "==4.5.5" },
     { name = "requests", specifier = "==2.32.4" },
@@ -1109,11 +1109,11 @@ wheels = [
 
 [[package]]
 name = "python-dotenv"
-version = "0.13.0"
+version = "1.2.2"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/4c/9e/95b06d832d8e5bbc60bed4a6d88463e5bbce82c383af6917eb17a3d8a60a/python-dotenv-0.13.0.tar.gz", hash = "sha256:3b9909bc96b0edc6b01586e1eed05e71174ef4e04c71da5786370cebea53ad74", size = 28679, upload-time = "2020-04-16T21:46:31.889Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/82/ed/0301aeeac3e5353ef3d94b6ec08bbcabd04a72018415dcb29e588514bba8/python_dotenv-1.2.2.tar.gz", hash = "sha256:2c371a91fbd7ba082c2c1dc1f8bf89ca22564a087c2c287cd9b662adde799cf3", size = 50135, upload-time = "2026-03-01T16:00:26.196Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/cb/2a/07f87440444fdf2c5870a710b6770d766a1c7df9c827b0c90e807f1fb4c5/python_dotenv-0.13.0-py2.py3-none-any.whl", hash = "sha256:25c0ff1a3e12f4bde8d592cc254ab075cfe734fc5dd989036716fd17ee7e5ec7", size = 17722, upload-time = "2020-04-16T21:46:30.269Z" },
+    { url = "https://files.pythonhosted.org/packages/0b/d7/1959b9648791274998a9c3526f6d0ec8fd2233e4d4acce81bbae76b44b2a/python_dotenv-1.2.2-py3-none-any.whl", hash = "sha256:1d8214789a24de455a8b8bd8ae6fe3c6b69a5e3d64aa8a8e5d68e694bbcb285a", size = 22101, upload-time = "2026-03-01T16:00:25.09Z" },
 ]
 
 [[package]]
